@@ -25,7 +25,7 @@ ARG CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'
 
 # The build stage runs on the BUILD host's architecture: its output (static files) is architecture-independent,
 # so no arm64 step runs under emulation. The final stage only COPYs into the multi-arch static-server image.
-FROM --platform=$BUILDPLATFORM node:26-slim@sha256:0d1e33586362bb9e608c4e751e7a9e7edb55c9ac11461ed5666af696cc461dd4 AS build
+FROM --platform=$BUILDPLATFORM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS build
 
 WORKDIR /app
 
