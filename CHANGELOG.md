@@ -7,6 +7,8 @@ Releases before 0.1.37 are recorded in the git history only.
 
 ## [Unreleased]
 
+- The gate settings button says it applies to **new** passes ("New passes: keep spent passes as receipts" / "New passes: remove when their credits reach zero"): from `access_gate` 0.0.15 each pass keeps the auto-burn setting it was minted with. Released with the mainnet record wave.
+
 ## [0.1.54] - 2026-12-05
 
 ### Added

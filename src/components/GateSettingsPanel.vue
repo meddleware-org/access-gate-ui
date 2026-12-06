@@ -130,7 +130,7 @@ async function run(what: string, build: () => Transaction | Promise<Transaction>
         {{ gate.paused ? 'Unpause purchases' : 'Pause purchases' }}
       </UiButton>
       <UiButton variant="ghost" :busy="busy === 'autoburn'" :disabled="busy !== null" @click="run('autoburn', () => buildSetAutoBurnAtZeroTx(ctx(), !gate.autoBurnAtZero))">
-        {{ gate.autoBurnAtZero ? 'Keep spent passes as receipts' : 'Remove passes when their credits reach zero' }}
+        {{ gate.autoBurnAtZero ? 'New passes: keep spent passes as receipts' : 'New passes: remove when their credits reach zero' }}
       </UiButton>
     </p>
 
