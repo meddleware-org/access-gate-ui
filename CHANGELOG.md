@@ -7,6 +7,10 @@ Releases before 0.1.37 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.1.56] - 2026-12-10
+
+- Moves to the republished testnet packages (`@meddleware/access-gate-client` 0.0.17, `@meddleware/sealed-storage-client` 0.0.30, FU-0244), `@meddleware/frontend-config` 0.0.21 with the documentation lint on, and Playwright 1.66 (FU-0152); the CI font step no longer needs python3.
+
 ## [0.1.55] - 2026-12-10
 
 - The gate settings button says it applies to **new** passes ("New passes: keep spent passes as receipts" / "New passes: remove when their credits reach zero"): from `access_gate` 0.0.15 each pass keeps the auto-burn setting it was minted with. Released with the mainnet record wave.
